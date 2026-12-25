@@ -84,15 +84,12 @@ let genderType = "female";
 
 function printGender() {
 
-    // Function scope
     let color = "brown";
 
-    if (genderType.startsWith("female")) {
+    if (genderType==="female") {
 
-        // Function-scoped because var is used
         var age = 30;
 
-        // Block-scoped because let is used
         let color = "pink";
 
         console.log("Inside if block color: " + color);
@@ -102,15 +99,13 @@ function printGender() {
     console.log("Outside if block color: " + color);
 }
 
-// First function call
 printGender();
 
 console.log("Global genderType: " + genderType);
 
-// Change global variable
+// Change global variable value
 genderType = "male";
 
-// Second function call
 printGender();
 
 console.log("Updated global genderType: " + genderType);
